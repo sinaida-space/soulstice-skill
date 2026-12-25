@@ -260,7 +260,7 @@ cultural projects in Amsterdam. She made SOULSTICE to run on her own work first:
 with no visible through-line and an artist statement that had to get written.
 
 - Work: [sinaida.eu](https://sinaida.eu)
-- Instagram: [@sin.ai.da](https://instagram.com/sin.ai.da)
+- Instagram: [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 ## License
 
